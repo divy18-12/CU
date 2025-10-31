@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divyansh</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="topcontainer">
+    <img src="cloud.png" alt="img" class="cloud-1">
+    <h1>I'm Divyansh</h1>
+    <h2>an aspiring doctor preparing for neet</h2>
+    <img src="mountain.png" alt="faied to load" class="mountain">
+    <img src="cloud.png" alt="img" class="cloud-2">
+  </div>
+  <div class="middle-container">
+    <div class="profile">
+      <img src="img.jpeg" alt="profile image" class="profile-img">
+      <h2>Hello</h2>
+      <p>I'm a NEET aspirant with a passion of medicine and a dream to become a Surgeon<br> "Driven by a lifelong passion of biology and human body"</p>
+    </div>
+    <hr>
+    <div class="skills">
+      <h2>My Skills.</h2>
+
+      <div class="skill-row">
+	      <img class="coding" src="coding.png" alt="skill">
+	      <h3>Academic skills</h3>
+	      <p> In-depth knowledge of Biology, espicially Human Anatomy and Physiology.<br> Conceptual clarity in physics and chemsistry</p>
+      </div>
+      <div class="skill-row2">
+	      <h3>Study Approach</h3>
+	      <img class="study" src="study.png" alt="test">
+	      <p>"Believe in smart work and cosistency"<br> "I enjoy enjoy making detailed notes and find late-night study sessions most productive".</p>
+      </div>
+      <div class="skill-row">
+	      <img class="coding" src="coding.png" alt="test">
+	      <h3> Fav Subject</h3>
+	      <p>Organic Chemistry: where others struggle, I Thrive.
+	      <br> - Organic Chemistry is not just my favorite subject- it's what I do best.</p>
+       </div>
+       <div class="skill-row">
+	      <h3> Hobbies</h3>
+	      <p> Apart from studies, I enjoy video editing and reading thriller novels.<p>
+       </div>
+       <div class="centered-quote">
+	      <b>" One Day, these sleepless nights will be worth it."
+       </div>
+       <hr>
+       <div class="contact-me">
+	      <h2>Get In Touch</h2>
+	      <p class="contact-message">PS: you can contact me for any other purpose also</p>
+	      <a class="btn" href="mailto:divyansh.kriss@gmail.com">CONTACT ME</a>
+       </div>
+       <div class="bottom-container">
+	      <p class="copyright">© 2025 Divyansh Singh.</p>
+       </div>
+
+      </body>
+      </html>
